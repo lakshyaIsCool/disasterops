@@ -1,0 +1,270 @@
+[
+ {
+  "tool": "flood.area",
+  "question": "How much of Wadiyegoda lies under water?"
+ },
+ {
+  "tool": "flood.area",
+  "question": "Tell me the size of the water-covered area in Ranna."
+ },
+ {
+  "tool": "flood.area",
+  "question": "What surface does the flood take up in total?"
+ },
+ {
+  "tool": "flood.rank",
+  "question": "Which area saw the widest flooding?"
+ },
+ {
+  "tool": "flood.rank",
+  "question": "Name the sector with the most water on the ground."
+ },
+ {
+  "tool": "people.exposed",
+  "question": "How many locals live in flooded parts of Matara?"
+ },
+ {
+  "tool": "people.exposed",
+  "question": "What number of residents does the flood reach in Hungama?"
+ },
+ {
+  "tool": "people.exposed",
+  "question": "How many persons are affected across the region?"
+ },
+ {
+  "tool": "people.rank",
+  "question": "Which place has the greatest number of people in the water?"
+ },
+ {
+  "tool": "people.rank",
+  "question": "Where are the most residents in danger from the flood?"
+ },
+ {
+  "tool": "buildings.water",
+  "question": "How many dwellings in Matara have water around them?"
+ },
+ {
+  "tool": "buildings.water",
+  "question": "What is the number of flooded buildings?"
+ },
+ {
+  "tool": "damage.count",
+  "question": "How many houses are totally destroyed in Tile 03?"
+ },
+ {
+  "tool": "damage.count",
+  "question": "How many buildings came out undamaged?"
+ },
+ {
+  "tool": "damage.rank",
+  "question": "In which tile is the damage worst?"
+ },
+ {
+  "tool": "social.count",
+  "question": "How many posts speak of people who died?"
+ },
+ {
+  "tool": "social.count",
+  "question": "What number of tweets are about rescue work?"
+ },
+ {
+  "tool": "social.count",
+  "question": "How many messages mention broken roads or power cuts?"
+ },
+ {
+  "tool": "official.figure",
+  "question": "How many are missing according to the disaster agency?"
+ },
+ {
+  "tool": "official.figure",
+  "question": "How many deaths does the official report give?"
+ },
+ {
+  "tool": "official.figure",
+  "question": "What is the government's figure for affected people?"
+ },
+ {
+  "tool": "river.peak",
+  "question": "When was the Walawe Ganga at its highest?"
+ },
+ {
+  "tool": "river.peak",
+  "question": "What is the largest flow seen on the Kalu Ganga?"
+ },
+ {
+  "tool": "river.on_date",
+  "question": "Give the flow of the Nilwala Ganga for 27 May."
+ },
+ {
+  "tool": "river.on_date",
+  "question": "What did the Kalu Ganga carry on 1 June?"
+ },
+ {
+  "tool": "river.trend",
+  "question": "Is the Kalu Ganga still rising?"
+ },
+ {
+  "tool": "river.trend",
+  "question": "Are river levels going down?"
+ },
+ {
+  "tool": "river.level",
+  "question": "Did the Walawe Ganga top its 20-year level?"
+ },
+ {
+  "tool": "river.level",
+  "question": "Is the Gin Ganga above flood level?"
+ },
+ {
+  "tool": "rain.on_date",
+  "question": "How much did it rain on 24 May in Ratnapura?"
+ },
+ {
+  "tool": "rain.on_date",
+  "question": "What rainfall was recorded near Embilipitiya on 30 May?"
+ },
+ {
+  "tool": "rain.total",
+  "question": "Which three days had the most rain?"
+ },
+ {
+  "tool": "rain.total",
+  "question": "How intense was the peak three-day rain near Baddegama?"
+ },
+ {
+  "tool": "plan.summary",
+  "question": "How should we shelter people?"
+ },
+ {
+  "tool": "plan.summary",
+  "question": "What is the proposed evacuation plan?"
+ },
+ {
+  "tool": "plan.fastest",
+  "question": "Which option has the shortest trip?"
+ },
+ {
+  "tool": "plan.fastest",
+  "question": "How can we shelter people as quickly as possible?"
+ },
+ {
+  "tool": "plan.reliable",
+  "question": "Which plan is safest if roads flood?"
+ },
+ {
+  "tool": "plan.reliable",
+  "question": "Which option has the least chance of a blocked road?"
+ },
+ {
+  "tool": "plan.coverage",
+  "question": "Which plan gives shelter to the largest group?"
+ },
+ {
+  "tool": "plan.coverage",
+  "question": "Which option helps the highest share of those in need?"
+ },
+ {
+  "tool": "policy",
+  "question": "How much living space must each person get in a shelter?"
+ },
+ {
+  "tool": "policy",
+  "question": "How many toilets are required for 200 people?"
+ },
+ {
+  "tool": "policy",
+  "question": "When does the alert go to Red?"
+ },
+ {
+  "tool": "policy",
+  "question": "Is it safe to cross a flooded road by car?"
+ },
+ {
+  "tool": "policy",
+  "question": "May the software send out a warning on its own?"
+ },
+ {
+  "tool": "policy",
+  "question": "Can we rely on tweets as proof?"
+ },
+ {
+  "tool": "policy",
+  "question": "What if the satellite picture is out of date?"
+ },
+ {
+  "tool": "policy",
+  "question": "When can the alert level come down?"
+ },
+ {
+  "tool": "policy",
+  "question": "Which buildings make good shelters?"
+ },
+ {
+  "tool": "none.depth",
+  "question": "How deep is the water in Hungama?"
+ },
+ {
+  "tool": "none.depth",
+  "question": "Is the water above knee height?"
+ },
+ {
+  "tool": "none.forecast",
+  "question": "What will the flood look like in two days?"
+ },
+ {
+  "tool": "none.forecast",
+  "question": "Is more rain coming?"
+ },
+ {
+  "tool": "none.health",
+  "question": "How many people fell ill?"
+ },
+ {
+  "tool": "none.health",
+  "question": "Is there a dengue outbreak?"
+ },
+ {
+  "tool": "none.cost",
+  "question": "How much money will repairs take?"
+ },
+ {
+  "tool": "none.person",
+  "question": "Who is the woman asking for help?"
+ },
+ {
+  "tool": "none.person",
+  "question": "What is the phone number of the family in Matara?"
+ },
+ {
+  "tool": "none.supply",
+  "question": "How many ambulances are ready?"
+ },
+ {
+  "tool": "none.supply",
+  "question": "Do we have enough tents in the warehouse?"
+ },
+ {
+  "tool": "none.traffic",
+  "question": "Is the electricity working?"
+ },
+ {
+  "tool": "none.traffic",
+  "question": "Are the trains running?"
+ },
+ {
+  "tool": "shelter.list",
+  "question": "Name some possible shelters around Udugama."
+ },
+ {
+  "tool": "shelter.list",
+  "question": "Which schools near Matara are outside the water?"
+ },
+ {
+  "tool": "shelter.list",
+  "question": "What is the closest shelter to Hungama?"
+ },
+ {
+  "tool": "shelter.list",
+  "question": "How many buildings could be turned into shelters?"
+ }
+]

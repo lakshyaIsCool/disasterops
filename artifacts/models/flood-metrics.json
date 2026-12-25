@@ -1,0 +1,66 @@
+{
+  "dataset": "Sen1Floods11 v1.1 hand-labelled",
+  "threshold": 0.6,
+  "outer_threshold": 0.03,
+  "outer_target_fnr": 0.1,
+  "outer_target_reached": true,
+  "nominal_level": 0.9,
+  "validation": {
+    "chips": 31,
+    "iou_water": 0.4810746180102708,
+    "precision": 0.7080158666773154,
+    "recall": 0.6001385532245217,
+    "baseline_otsu_iou": 0.11694737925926418,
+    "area_interval": {
+      "achieved": 1.0,
+      "low": 0.889740999265246,
+      "high": 0.9999999999999999,
+      "n": 31,
+      "mean_width": 0.19243989619575366
+    },
+    "outer_mask_mean_fnr": 0.08259504039461321,
+    "outer_mask_mean_area": 0.26546091740197847,
+    "true_mean_area": 0.05929744754009841
+  },
+  "calibration_events": {
+    "events": [
+      "Bolivia",
+      "Mekong",
+      "Nigeria",
+      "Spain"
+    ],
+    "chips": 93,
+    "iou_water": 0.7664165542524947,
+    "precision": 0.889794784874617,
+    "recall": 0.8467982408628941,
+    "baseline_otsu_iou": 0.33621865196206696,
+    "area_interval": {
+      "achieved": 1.0,
+      "low": 0.9603310973796383,
+      "high": 0.9999999999999999,
+      "n": 93,
+      "mean_width": 0.2829688930124746
+    },
+    "outer_mask_mean_fnr": 0.0694366191245248,
+    "outer_mask_mean_area": 0.37247790458242924,
+    "true_mean_area": 0.19221440889131167
+  },
+  "test_event": {
+    "event": "Sri-Lanka",
+    "chips": 42,
+    "iou_water": 0.46032147671021284,
+    "precision": 0.7156288600968517,
+    "recall": 0.5633731520293752,
+    "baseline_otsu_iou": 0.1666238889702285,
+    "area_interval": {
+      "achieved": 0.9523809523809523,
+      "low": 0.8420986468452026,
+      "high": 0.9868427513607937,
+      "n": 42,
+      "mean_width": 0.24931633012316928
+    },
+    "outer_mask_mean_fnr": 0.13900106393971537,
+    "outer_mask_mean_area": 0.321113999489397,
+    "true_mean_area": 0.11235718686898315
+  }
+}

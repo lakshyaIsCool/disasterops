@@ -1,0 +1,91 @@
+{
+  "dataset": "HumAID (events configuration)",
+  "base_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "nominal_level": 0.9,
+  "training_posts": 17110,
+  "training_events": [
+    "california_wildfires_2018",
+    "canada_wildfires_2016",
+    "cyclone_idai_2019",
+    "ecuador_earthquake_2016",
+    "greece_wildfires_2018",
+    "hurricane_dorian_2019",
+    "hurricane_florence_2018",
+    "hurricane_irma_2017",
+    "hurricane_maria_2017",
+    "hurricane_matthew_2016",
+    "italy_earthquake_aug_2016",
+    "kaikoura_earthquake_2016",
+    "maryland_floods_2018",
+    "midwestern_us_floods_2019",
+    "pakistan_earthquake_2019",
+    "puebla_mexico_earthquake_2017"
+  ],
+  "calibration_event": {
+    "event": "kerala_floods_2018",
+    "posts": 7984,
+    "macro_f1": 0.628973311110115,
+    "accuracy": 0.7234468937875751,
+    "baseline_macro_f1": 0.5481864627110512,
+    "baseline_accuracy": 0.6400300601202404,
+    "ece": 0.03924449837462574,
+    "set_coverage": 0.9001753507014028,
+    "mean_set_size": 1.8245240480961924,
+    "f1": {
+      "caution_and_advice": 0.4406779661016949,
+      "displaced_people_and_evacuations": 0.6165413533834586,
+      "infrastructure_and_utility_damage": 0.6494688922610015,
+      "injured_or_dead_people": 0.8804204993429697,
+      "not_humanitarian": 0.4793678665496049,
+      "other_relevant_information": 0.43063932448733416,
+      "requests_or_urgent_needs": 0.5925457991156032,
+      "rescue_volunteering_or_donation_effort": 0.8469601677148847,
+      "sympathy_and_support": 0.7241379310344828
+    }
+  },
+  "test_events": [
+    {
+      "event": "srilanka_floods_2017",
+      "posts": 560,
+      "macro_f1": 0.6710661754358935,
+      "accuracy": 0.7946428571428571,
+      "baseline_macro_f1": 0.5895985053176174,
+      "baseline_accuracy": 0.7178571428571429,
+      "ece": 0.03917862351586736,
+      "set_coverage": 0.9160714285714285,
+      "mean_set_size": 1.675,
+      "f1": {
+        "caution_and_advice": 0.7719298245614035,
+        "infrastructure_and_utility_damage": 0.7317073170731707,
+        "injured_or_dead_people": 0.8863636363636364,
+        "not_humanitarian": 0.25,
+        "other_relevant_information": 0.5333333333333333,
+        "requests_or_urgent_needs": 0.5633802816901409,
+        "rescue_volunteering_or_donation_effort": 0.8976377952755905,
+        "sympathy_and_support": 0.7341772151898734
+      }
+    },
+    {
+      "event": "hurricane_harvey_2017",
+      "posts": 9112,
+      "macro_f1": 0.7067233232246655,
+      "accuracy": 0.7349648814749781,
+      "baseline_macro_f1": 0.6545346695116434,
+      "baseline_accuracy": 0.6741659350307287,
+      "ece": 0.053634875395850296,
+      "set_coverage": 0.9175812115891132,
+      "mean_set_size": 1.7284899034240562,
+      "f1": {
+        "caution_and_advice": 0.6635071090047393,
+        "displaced_people_and_evacuations": 0.8958904109589041,
+        "infrastructure_and_utility_damage": 0.8176204199258954,
+        "injured_or_dead_people": 0.9362606232294618,
+        "not_humanitarian": 0.38782608695652177,
+        "other_relevant_information": 0.4919972164231037,
+        "requests_or_urgent_needs": 0.5494994438264739,
+        "rescue_volunteering_or_donation_effort": 0.8441176470588235,
+        "sympathy_and_support": 0.7737909516380655
+      }
+    }
+  ]
+}

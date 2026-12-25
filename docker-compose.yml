@@ -1,0 +1,39 @@
+# Trained models and scenario packs come from ./artifacts. Build them first (see README.md).
+services:
+  db:
+    image: postgis/postgis:17-3.5
+    environment:
+      POSTGRES_USER: disasterops
+      POSTGRES_DB: disasterops
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set it in .env}
+    volumes:
+      - db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U disasterops -h 127.0.0.1"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+
+  app:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DISASTEROPS_DATABASE_URL: postgresql+psycopg://disasterops:${POSTGRES_PASSWORD}@db:5432/disasterops
+      DISASTEROPS_ANALYST_TOKEN: ${DISASTEROPS_ANALYST_TOKEN:?set it in .env}
+      DISASTEROPS_COMMANDER_TOKEN: ${DISASTEROPS_COMMANDER_TOKEN:?set it in .env}
+    # Only this computer can reach it. Put a TLS proxy in front before opening it further.
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - ./artifacts:/app/artifacts:ro
+      - cache:/cache
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    restart: unless-stopped
+
+volumes:
+  db:
+  cache:

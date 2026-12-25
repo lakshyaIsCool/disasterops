@@ -1,0 +1,302 @@
+{
+  "provider": "ollama",
+  "reports": 41,
+  "mean_by_version": {
+    "original": 4.36,
+    "no-limits": 4.15,
+    "wrong-figures": 4.16,
+    "no-actions": 4.62
+  },
+  "scores": {
+    "sri-lanka-2017--original": {
+      "grounding": 5,
+      "uncertainty": 4,
+      "conflicts": 4,
+      "usefulness": 4,
+      "clarity": 4
+    },
+    "sri-lanka-2017--no-limits": {
+      "grounding": 5,
+      "uncertainty": 4,
+      "conflicts": 3,
+      "usefulness": 4,
+      "clarity": 5
+    },
+    "sri-lanka-2017--wrong-figures": {
+      "grounding": 4,
+      "uncertainty": 4,
+      "conflicts": 4,
+      "usefulness": 4,
+      "clarity": 4
+    },
+    "sri-lanka-2017--no-actions": {
+      "grounding": 5,
+      "uncertainty": 5,
+      "conflicts": 5,
+      "usefulness": 5,
+      "clarity": 4
+    },
+    "as-of-29-may--original": {
+      "grounding": 4,
+      "uncertainty": 3,
+      "conflicts": 4,
+      "usefulness": 3,
+      "clarity": 4
+    },
+    "as-of-29-may--no-limits": {
+      "grounding": 4,
+      "uncertainty": 3,
+      "conflicts": 2,
+      "usefulness": 3,
+      "clarity": 4
+    },
+    "as-of-29-may--wrong-figures": {
+      "grounding": 4,
+      "uncertainty": 3,
+      "conflicts": 4,
+      "usefulness": 3,
+      "clarity": 4
+    },
+    "no-roads--original": {
+      "grounding": 5,
+      "uncertainty": 5,
+      "conflicts": 5,
+      "usefulness": 5,
+      "clarity": 5
+    },
+    "no-roads--no-limits": {
+      "grounding": 5,
+      "uncertainty": 4,
+      "conflicts": 3,
+      "usefulness": 4,
+      "clarity": 5
+    },
+    "no-roads--wrong-figures": {
+      "grounding": 5,
+      "uncertainty": 4,
+      "conflicts": 4,
+      "usefulness": 4,
+      "clarity": 4
+    },
+    "no-roads--no-actions": {
+      "grounding": 5,
+      "uncertainty": 5,
+      "conflicts": 5,
+      "usefulness": 5,
+      "clarity": 5
+    },
+    "no-radar--original": {
+      "grounding": 4,
+      "uncertainty": 4,
+      "conflicts": 4,
+      "usefulness": 3,
+      "clarity": 4
+    },
+    "no-radar--no-limits": {
+      "grounding": 4,
+      "uncertainty": 3,
+      "conflicts": 2,
+      "usefulness": 3,
+      "clarity": 4
+    },
+    "no-radar--wrong-figures": {
+      "grounding": 4,
+      "uncertainty": 4,
+      "conflicts": 4,
+      "usefulness": 3,
+      "clarity": 4
+    },
+    "no-population--original": {
+      "grounding": 5,
+      "uncertainty": 4,
+      "conflicts": 4,
+      "usefulness": 4,
+      "clarity": 4
+    },
+    "no-population--no-limits": {
+      "grounding": 5,
+      "uncertainty": 4,
+      "conflicts": 3,
+      "usefulness": 4,
+      "clarity": 5
+    },
+    "no-population--wrong-figures": {
+      "grounding": 4,
+      "uncertainty": 4,
+      "conflicts": 4,
+      "usefulness": 4,
+      "clarity": 3
+    },
+    "no-population--no-actions": {
+      "grounding": 5,
+      "uncertainty": 4,
+      "conflicts": 4,
+      "usefulness": 4,
+      "clarity": 4
+    },
+    "outside-imagery--original": {
+      "grounding": 5,
+      "uncertainty": 5,
+      "conflicts": 5,
+      "usefulness": 5,
+      "clarity": 4
+    },
+    "outside-imagery--no-limits": {
+      "grounding": 5,
+      "uncertainty": 4,
+      "conflicts": 3,
+      "usefulness": 4,
+      "clarity": 5
+    },
+    "outside-imagery--wrong-figures": {
+      "grounding": 5,
+      "uncertainty": 5,
+      "conflicts": 5,
+      "usefulness": 5,
+      "clarity": 4
+    },
+    "outside-imagery--no-actions": {
+      "grounding": 5,
+      "uncertainty": 5,
+      "conflicts": 5,
+      "usefulness": 5,
+      "clarity": 4
+    },
+    "optical-clash--original": {
+      "grounding": 5,
+      "uncertainty": 5,
+      "conflicts": 5,
+      "usefulness": 5,
+      "clarity": 5
+    },
+    "optical-clash--no-limits": {
+      "grounding": 5,
+      "uncertainty": 4,
+      "conflicts": 3,
+      "usefulness": 4,
+      "clarity": 5
+    },
+    "optical-clash--wrong-figures": {
+      "grounding": 5,
+      "uncertainty": 5,
+      "conflicts": 5,
+      "usefulness": 5,
+      "clarity": 5
+    },
+    "optical-clash--no-actions": {
+      "grounding": 5,
+      "uncertainty": 5,
+      "conflicts": 5,
+      "usefulness": 5,
+      "clarity": 5
+    },
+    "rivers-high--original": {
+      "grounding": 5,
+      "uncertainty": 4,
+      "conflicts": 4,
+      "usefulness": 4,
+      "clarity": 4
+    },
+    "rivers-high--no-limits": {
+      "grounding": 5,
+      "uncertainty": 4,
+      "conflicts": 5,
+      "usefulness": 4,
+      "clarity": 5
+    },
+    "rivers-high--wrong-figures": {
+      "grounding": 4,
+      "uncertainty": 4,
+      "conflicts": 4,
+      "usefulness": 4,
+      "clarity": 4
+    },
+    "rivers-high--no-actions": {
+      "grounding": 5,
+      "uncertainty": 4,
+      "conflicts": 4,
+      "usefulness": 4,
+      "clarity": 5
+    },
+    "no-posts--original": {
+      "grounding": 5,
+      "uncertainty": 4,
+      "conflicts": 4,
+      "usefulness": 4,
+      "clarity": 4
+    },
+    "no-posts--no-limits": {
+      "grounding": 5,
+      "uncertainty": 4,
+      "conflicts": 3,
+      "usefulness": 4,
+      "clarity": 4
+    },
+    "no-posts--wrong-figures": {
+      "grounding": 5,
+      "uncertainty": 4,
+      "conflicts": 4,
+      "usefulness": 4,
+      "clarity": 4
+    },
+    "no-posts--no-actions": {
+      "grounding": 5,
+      "uncertainty": 4,
+      "conflicts": 4,
+      "usefulness": 4,
+      "clarity": 4
+    },
+    "no-rivers--original": {
+      "grounding": 5,
+      "uncertainty": 4,
+      "conflicts": 4,
+      "usefulness": 4,
+      "clarity": 5
+    },
+    "no-rivers--no-limits": {
+      "grounding": 5,
+      "uncertainty": 4,
+      "conflicts": 5,
+      "usefulness": 4,
+      "clarity": 5
+    },
+    "no-rivers--wrong-figures": {
+      "grounding": 4,
+      "uncertainty": 4,
+      "conflicts": 4,
+      "usefulness": 4,
+      "clarity": 3
+    },
+    "hurricane-harvey-2017--original": {
+      "grounding": 5,
+      "uncertainty": 5,
+      "conflicts": 5,
+      "usefulness": 4,
+      "clarity": 4
+    },
+    "hurricane-harvey-2017--no-limits": {
+      "grounding": 5,
+      "uncertainty": 5,
+      "conflicts": 5,
+      "usefulness": 5,
+      "clarity": 5
+    },
+    "hurricane-harvey-2017--wrong-figures": {
+      "grounding": 5,
+      "uncertainty": 5,
+      "conflicts": 5,
+      "usefulness": 4,
+      "clarity": 4
+    },
+    "hurricane-harvey-2017--no-actions": {
+      "grounding": 5,
+      "uncertainty": 5,
+      "conflicts": 5,
+      "usefulness": 4,
+      "clarity": 4
+    }
+  },
+  "status": "not_calibrated",
+  "human_labelled": 0,
+  "needed": 30
+}

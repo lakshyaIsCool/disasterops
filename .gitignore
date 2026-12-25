@@ -1,0 +1,22 @@
+# Secrets and local state
+.env
+*.db
+*.db-shm
+*.db-wal
+
+# Built from public data under non-commercial licences. See docs/data.md.
+/data/
+artifacts/models/*.pt
+artifacts/models/social/
+artifacts/scenarios/
+
+# Tools
+__pycache__/
+*.egg-info/
+.hypothesis/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.venv/
+node_modules/
+web/dist/
