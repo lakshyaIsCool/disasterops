@@ -45,6 +45,7 @@ disasterops = "disasterops.cli:main"
 packages = ["src/disasterops"]
 
 [tool.pytest.ini_options]
+pythonpath = ["."]  # Lets plain "pytest" import the shared helpers in tests/.
 testpaths = ["tests"]
 addopts = "-q --strict-markers"
 markers = [
